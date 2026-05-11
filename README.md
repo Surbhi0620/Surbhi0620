@@ -84,23 +84,23 @@ Implementation of FFT, DFT, Convolution, Correlation and Signal Analysis.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Surbhi0620&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Surbhi0620&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Surbhi0620&layout=compact&theme=tokyonight" />
 </p>
 
 ---
 
 ## 🌐 Connect With Me
 
-- LinkedIn: www.linkedin.com/in/YOUR-LINK
-- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: www.linkedin.com/in/surbhi-gupta-716808290
+- GitHub: https://github.com/Surbhi0620
 
 ---
 
